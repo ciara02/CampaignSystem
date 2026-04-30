@@ -20,6 +20,7 @@ return new class extends Migration
 
             $table->date('sales_date');
             $table->string('or_number')->nullable();
+            $table->string('reference_no')->nullable();
             $table->decimal('sales_amount', 12, 2);
 
             $table->string('attachment')->nullable(); 
