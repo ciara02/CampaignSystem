@@ -14,8 +14,8 @@ Route::post('/registration', [RegistrationController::class, 'store']);
 Route::get('/checkStore', [RegistrationController::class, 'checkStore']);
 Route::post('/setPassword', [RegistrationController::class, 'setPassword']);
 Route::post('/setNewPassword', [RegistrationController::class, 'setNewPassword']);
-Route::get('/auth/azure/redirect', [AzureController::class, 'redirect']);
-Route::get('/auth/azure/callback', [AzureController::class, 'callback']);
+// Route::get('/auth/azure/redirect', [AzureController::class, 'redirect']);
+// Route::get('/auth/azure/callback', [AzureController::class, 'callback']);
 
 Route::middleware('auth:sanctum')->group(function () {
 
