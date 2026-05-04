@@ -40,4 +40,8 @@ return [
             'redirect' => env('AZURE_REDIRECT_URI'),
         ],
 
+     'google_vision' => [
+            'key' => env('GOOGLE_VISION_KEY'),
+        ],
+
 ];

@@ -2179,17 +2179,17 @@ progress {
   --bs-table-bg-type: var(--bs-table-striped-bg);
 }
 
-.table-active {
+/* .table-active {
   --bs-table-color-state: var(--bs-table-active-color);
   --bs-table-bg-state: var(--bs-table-active-bg);
-}
+} */
 
-.table-hover > tbody > tr:hover > * {
+/* .table-hover > tbody > tr:hover > * {
   --bs-table-color-state: var(--bs-table-hover-color);
   --bs-table-bg-state: var(--bs-table-hover-bg);
-}
+} */
 
-.table-primary {
+/* .table-primary {
   --bs-table-color: #000;
   --bs-table-bg: rgb(210, 219.4, 240.6);
   --bs-table-border-color: rgb(168, 175.52, 192.48);
@@ -2201,9 +2201,9 @@ progress {
   --bs-table-hover-color: #000;
   color: var(--bs-table-color);
   border-color: var(--bs-table-border-color);
-}
+} */
 
-.table-secondary {
+/* .table-secondary {
   --bs-table-color: #000;
   --bs-table-bg: rgb(209.2, 234.2, 253);
   --bs-table-border-color: rgb(167.36, 187.36, 202.4);
@@ -2215,9 +2215,9 @@ progress {
   --bs-table-hover-color: #000;
   color: var(--bs-table-color);
   border-color: var(--bs-table-border-color);
-}
+} */
 
-.table-success {
+/* .table-success {
   --bs-table-color: #000;
   --bs-table-bg: rgb(215.4, 244.6, 229.4);
   --bs-table-border-color: rgb(172.32, 195.68, 183.52);
@@ -2229,9 +2229,9 @@ progress {
   --bs-table-hover-color: #000;
   color: var(--bs-table-color);
   border-color: var(--bs-table-border-color);
-}
+} */
 
-.table-info {
+/* .table-info {
   --bs-table-color: #000;
   --bs-table-bg: rgb(206.2, 239.6, 254.2);
   --bs-table-border-color: rgb(164.96, 191.68, 203.36);
@@ -2285,9 +2285,9 @@ progress {
   --bs-table-hover-color: #000;
   color: var(--bs-table-color);
   border-color: var(--bs-table-border-color);
-}
+} */
 
-.table-dark {
+/* .table-dark {
   --bs-table-color: #fff;
   --bs-table-bg: #11142d;
   --bs-table-border-color: rgb(64.6, 67, 87);
@@ -2299,7 +2299,7 @@ progress {
   --bs-table-hover-color: #fff;
   color: var(--bs-table-color);
   border-color: var(--bs-table-border-color);
-}
+} */
 
 .table-responsive {
   overflow-x: auto;
@@ -16073,15 +16073,6 @@ ul {
   color: #0d6efd;
 }
 
-.draft-row {
-  cursor: pointer;
-  transition: 0.2s;
-}
-
-.draft-row:hover {
-  text-decoration: underline;
-}
-
 .table-wrapper {
   max-height: 550px;   /* adjust height */
   overflow-y: auto;
@@ -16109,11 +16100,42 @@ input[type="number"] {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background-color: #5d87ff;
-  color: white;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: bold;
-  padding: 22px;
+  color: white;
+}
+
+.avatar-text {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.selected-row td {
+  background-color: #cfe2ff !important;
+}
+
+.draft-row:hover td {
+  background-color: #cfe2ff !important;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.status-badge {
+  display: block;
+  width: 100px;
+  margin-bottom: 3px;
+  text-align: center;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+  transition: transform 0.2s ease;
+}
+
+.preview-image:hover {
+  transform: scale(1.5);
 }
