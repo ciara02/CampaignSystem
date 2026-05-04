@@ -92,7 +92,11 @@ router.beforeEach((to, from, next) => {
     return next('/admin');
   }
 
-  next();
+  document.title = to.meta.title
+    ? `${to.meta.title} | Aukey Campaign`
+    : 'Aukey Campaign'
+
+  next()
 });
 
 export default router
